@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Parth Kute | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    nav a {
+      margin-left: 18px;
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #0077ff;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    /* PROFILE IMAGE FIX */
+    .profile-pic {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background-image: url("profile.jpg");
+      background-size: cover;
+      background-position: center top; /* 🔥 FACE ALWAYS VISIBLE */
+      border: 3px solid #0077ff;
+      margin: 0 auto 20px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 28px;
+      background: #0077ff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .btn:hover {
+      background: #005edc;
+    }
+
+    h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #eee;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .card h4 {
+      margin-bottom: 10px;
+      color: #0077ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #eee;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 28px;
+      }
+
+      .profile-pic {
+        width: 140px;
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Parth Kute</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <!-- PROFILE IMAGE -->
+  <div class="profile-pic"></div>
+
+  <h2>Hi, I'm Parth Kute</h2>
+  <p>Computer Science Student | Cybersecurity & Web Enthusiast</p>
+  <a href="#projects" class="btn">View My Projects</a>
+</section>
+
+<section id="about">
+  <h3>About Me</h3>
+  <p>
+    I am a Computer Science student with a strong interest in cybersecurity and web
+    development. I have completed a cybersecurity internship where I gained hands-on
+    experience in vulnerability assessment, penetration testing, SOC basics, and
+    security tools.
+    <br><br>
+    I enjoy working on real-world projects and continuously improving my technical
+    skills while contributing to meaningful initiatives.
+  </p>
+</section>
+
+<section id="skills">
+  <h3>Skills</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>Cybersecurity</h4>
+      <p>
+        Vulnerability Assessment & Penetration Testing (VAPT)<br>
+        Network & Information Security<br>
+        SOC (Basic)<br>
+        GRC (Basic)
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Tools</h4>
+      <p>
+        Nmap<br>
+        Burp Suite<br>
+        Metasploit
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Web & Programming</h4>
+      <p>
+        HTML<br>
+        CSS<br>
+        JavaScript (Basics)<br>
+        Python<br>
+        Java
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Strengths</h4>
+      <p>
+        Problem Solving<br>
+        Logical Reasoning<br>
+        Communication Skills<br>
+        Quick Learner
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h3>Experience</h3>
+  <div class="card">
+    <h4>Cybersecurity Intern | Cyberfortix</h4>
+    <p>
+      <strong>Duration:</strong> 1 Month (Online) – 2025<br><br>
+      • Conducted Vulnerability Assessment and Penetration Testing (VAPT).<br>
+      • Assisted in basic SOC operations and log analysis.<br>
+      • Learned Governance, Risk, and Compliance (GRC).<br>
+      • Used Nmap, Burp Suite, and Metasploit.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h3>Projects</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>SWDE Website Project</h4>
+      <p>
+        A live web development project focused on clean UI, responsiveness,
+        and performance optimization.
+        <br><br>
+        🔗 <a href="https://swde.netlify.app/" target="_blank">View Live Project</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Personal Portfolio Website</h4>
+      <p>
+        Designed and developed a professional personal portfolio website showcasing
+        skills, experience, and real-world projects.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Contact</h3>
+  <p><strong>Email:</strong> kuteparth19@gmail.com</p>
+  <p><strong>Phone:</strong> +91 8850264200</p>
+  <p><strong>Location:</strong> Mumbai, India</p>
+  <p><strong>Languages:</strong> English, Hindi, Marathi</p>
+</section>
+
+<footer>
+  © 2026 Parth Kute | Portfolio
+</footer>
+
+</body>
+</html>
